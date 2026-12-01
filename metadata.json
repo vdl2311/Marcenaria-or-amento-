@@ -1,0 +1,6 @@
+{
+  "name": "Marcenaria Inteligente AI",
+  "description": "Sistema de Engenharia de Produção, Quantitativo de Materiais, Otimização de Corte e Precificação para marcenarias sob medida.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
